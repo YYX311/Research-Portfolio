@@ -10,6 +10,19 @@ Research and engineering across interactive computing, connected healthcare, saf
 
 My projects share a methodological interest in how observations of human actions and physical systems become dependable evidence: controlling input errors, contextualising sensor measurements, recording events, and supporting informed human interpretation.
 
+## Research manuscripts
+
+Selected manuscript versions on reliable interaction and coordination in interactive and distributed systems.
+
+| Manuscript | Research focus | Full text |
+| --- | --- | --- |
+| **Beyond Instantaneous Activation: Time-Gated Cumulative Contact and Local Behavioural Logging for Standalone VR** (ICHEC 2026) | Time-gated interaction, cumulative contact and local behavioural event logging in standalone VR | [Read PDF](publications/ICHEC_2026_Manuscript.pdf) |
+| **Where Should Collaborators Wait? Gating, Retry, and Server Retention for Capacity-Bounded Shared Resources** (CSCWD 2027) | Coordination mechanisms, gating, retry and server retention for capacity-bounded shared resources | [Read PDF](publications/CSCWD_2027_Manuscript.pdf) |
+
+[Browse the manuscript collection](publications/README.md).
+
+These are manuscript versions; their availability here does not establish peer-review, acceptance or publication status.
+
 ## Selected projects
 
 | Project | Research and technical focus |
@@ -29,4 +42,4 @@ My projects share a methodological interest in how observations of human actions
 
 The [personal portfolio](https://yuxuan-yang-portfolio.pages.dev/?v=45) includes interactive demonstrations, selected artefacts and descriptions of individual contributions. This repository provides a concise public index of the research themes and methods. Demonstrations and research prototypes should be interpreted according to the evidence provided on each project page.
 
-Unpublished review manuscripts, employer-owned materials, private operational data and confidential application documents are not distributed here. Project descriptions do not grant a licence to third-party intellectual property.
+The manuscript section contains selected research drafts. Employer-owned materials, private operational data and confidential application documents are not distributed here. Project descriptions do not grant a licence to third-party intellectual property.
