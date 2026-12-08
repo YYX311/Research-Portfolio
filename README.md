@@ -38,6 +38,19 @@ These are manuscript versions; their availability here does not establish peer-r
 - Research Assistant, Metaverse+ Lab, The Hong Kong Polytechnic University.
 - AI-Driven Product Engineer, Accel Group Holdings.
 
+## Honours & awards
+
+- **Third Prize — 13th Future Designer · National College Digital Art & Design Awards (NCDA)** — August 2025. Listed on my LinkedIn profile under the Ministry of Industry and Information Technology (China). [Award record on LinkedIn](https://hk.linkedin.com/in/yuxuanyang0311). [Competition website](https://www.ncda.org.cn/).
+
+## Professional certifications
+
+| Certification | Issuing organisation | Date |
+| --- | --- | --- |
+| Google Project Management: Professional Certificate | Google | February 2025 |
+| Google UX Design Professional Certificate | Google | October 2024 |
+
+Certificate records and credential links are available under Licenses & Certifications on my [LinkedIn profile](https://hk.linkedin.com/in/yuxuanyang0311).
+
 ## Evidence and access
 
 The [personal portfolio](https://yuxuan-yang-portfolio.pages.dev/?v=45) includes interactive demonstrations, selected artefacts and descriptions of individual contributions. This repository provides a concise public index of the research themes and methods. Demonstrations and research prototypes should be interpreted according to the evidence provided on each project page.
